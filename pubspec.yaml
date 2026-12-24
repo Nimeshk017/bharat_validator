@@ -1,0 +1,14 @@
+name: bharat_validators
+description: >-
+  Validators for Indian identifiers: PAN, GSTIN, IFSC, UPI VPA, Aadhaar
+  (Verhoeff checksum) and mobile numbers. Pure Dart, no dependencies.
+version: 0.1.0
+repository: https://github.com/nexuslink/bharat_validators
+issue_tracker: https://github.com/nexuslink/bharat_validators/issues
+
+environment:
+  sdk: ^3.5.0
+
+dev_dependencies:
+  lints: ^5.0.0
+  test: ^1.25.0
