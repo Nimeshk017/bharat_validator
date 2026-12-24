@@ -1,7 +1,7 @@
 # Publishes to pub.dev when a tag like v0.1.0 is pushed.
 #
 # Requires automated publishing to be enabled once on
-# https://pub.dev/packages/bharat_validators/admin — set the repository and
+# https://pub.dev/packages/indian_id_validators/admin — set the repository and
 # the tag pattern v{{version}}. No secrets or tokens are needed: the job
 # authenticates with pub.dev over OIDC.
 name: Publish

@@ -6,7 +6,7 @@
 /// Flutter `FormField.validator`.
 ///
 /// ```dart
-/// import 'package:bharat_validators/bharat_validators.dart';
+/// import 'package:indian_id_validators/indian_id_validators.dart';
 ///
 /// void main() {
 ///   print(PanValidator.isValid('ABCPD1234E')); // true

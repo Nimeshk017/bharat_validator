@@ -1,4 +1,4 @@
-import 'package:bharat_validators/bharat_validators.dart';
+import 'package:indian_id_validators/indian_id_validators.dart';
 
 void main() {
   // All identifiers below are synthetic.
