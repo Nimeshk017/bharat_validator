@@ -1,6 +1,6 @@
-# indian_id_validators
+# pan_gstin_aadhaar
 
-[![pub package](https://img.shields.io/pub/v/indian_id_validators.svg)](https://pub.dev/packages/indian_id_validators)
+[![pub package](https://img.shields.io/pub/v/pan_gstin_aadhaar.svg)](https://pub.dev/packages/pan_gstin_aadhaar)
 
 Validators for Indian identifiers — **PAN**, **GSTIN**, **IFSC**, **UPI**,
 **Aadhaar** and **mobile numbers**. Pure Dart, zero dependencies, works in
@@ -24,7 +24,7 @@ Aadhaar's Verhoeff digit both catch typos a regex never will.
 ## Install
 
 ```sh
-dart pub add indian_id_validators
+dart pub add pan_gstin_aadhaar
 ```
 
 ## Usage
@@ -32,7 +32,7 @@ dart pub add indian_id_validators
 Every validator has the same two entry points:
 
 ```dart
-import 'package:indian_id_validators/indian_id_validators.dart';
+import 'package:pan_gstin_aadhaar/pan_gstin_aadhaar.dart';
 
 void main() {
   // Quick boolean check.

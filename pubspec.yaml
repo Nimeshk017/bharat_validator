@@ -1,4 +1,4 @@
-name: indian_id_validators
+name: pan_gstin_aadhaar
 description: >-
   Validators for Indian identifiers: PAN, GSTIN, IFSC, UPI VPA, Aadhaar
   (Verhoeff checksum) and mobile numbers. Pure Dart, no dependencies.
