@@ -3,6 +3,12 @@
 All notable changes to this package are documented here. This project follows
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 0.1.1
+
+- Re-release so pub.dev can verify the `repository` link. 0.1.0 was
+  published before the repository held a matching `pubspec.yaml`.
+  No code changes.
+
 ## 0.1.0
 
 Initial release.
